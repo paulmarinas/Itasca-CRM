@@ -1,0 +1,11 @@
+UPDATE users SET user_first = 'Floodlight', user_last = 'Design', user_email = 'web@floodlightdesign.com', user_login="" WHERE user_id=1;
+
+UPDATE users SET user_password = MD5('Floodlight2024Design') WHERE user_id=1;
+
+ALTER TABLE `wp_leads_actions` ADD INDEX `la_user_id_index` (`la_user_id`);
+
+ALTER TABLE `wp_leads_actions` ADD INDEX `la_updatedby_index` (`la_updatedby`);
+
+ALTER TABLE `clients` ADD INDEX `client_updatedby_index` (`client_updatedby`);
+
+ALTER TABLE `materials` ADD INDEX `material_updatedby_index` (`material_updatedby`);

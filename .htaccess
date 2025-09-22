@@ -1,0 +1,68 @@
+Options -Indexes
+Options Includes FollowSymLinks
+
+RewriteEngine On
+
+RewriteBase /
+
+RewriteCond %{QUERY_STRING} client=([0-9]+) [NC]
+RewriteRule ^wallprotex/quotes/add/? https://program2.itascaplastics.com/wallprotex-quotes/create/ [R=301,L]
+RewriteRule ^wallprotex/quotes/view/([0-9]+)?   https://program2.itascaplastics.com/wallprotex-quotes/edit/$1/  [R=301,L]
+RewriteRule ^wallprotex/quotes/?   https://program2.itascaplastics.com/wallprotex-quotes/  [R=301,L]
+
+RewriteRule ^wallprotex/projects/view/([0-9]+)?   https://program2.itascaplastics.com/wallprotex-projects/edit/$1/  [R=301,L]
+RewriteRule ^wallprotex/projects/?   https://program2.itascaplastics.com/wallprotex-projects/  [R=301,L]
+
+RewriteRule ^wallprotex/products/view/([0-9]+)?   https://program2.itascaplastics.com/wallprotex-products/edit/$1/  [R=301,L]
+RewriteRule ^wallprotex/products/?   https://program2.itascaplastics.com/wallprotex-products/  [R=301,L]
+
+RewriteRule ^wallprotex/kits/view/([0-9]+)?   https://program2.itascaplastics.com/wallprotex-kits/edit/$1/  [R=301,L]
+RewriteRule ^wallprotex/kits/?   https://program2.itascaplastics.com/wallprotex-kits/  [R=301,L]
+
+
+RewriteRule ^wallprotex/leads/view/([0-9]+)?   https://program2.itascaplastics.com/wallprotex-leads/edit/$1/  [R=301,L]
+RewriteRule ^wallprotex/leads/([0-9]+)?   https://program2.itascaplastics.com/wallprotex-leads/edit/$1/  [R=301,L]
+RewriteRule ^wallprotex/leads/?   https://program2.itascaplastics.com/wallprotex-leads/?  [R=301,L]
+
+RewriteRule ^users/view/([0-9]+)?   https://program2.itascaplastics.com/users/edit/$1/  [R=301,L]
+RewriteRule ^users/?   https://program2.itascaplastics.com/users/  [R=301,L]
+
+
+RewriteCond %{QUERY_STRING} t=product
+RewriteRule ^wallprotex/components/   https://program2.itascaplastics.com/wallprotex-components/  [R=301,L]
+
+RewriteCond %{QUERY_STRING} t=type
+RewriteRule ^wallprotex/components/   https://program2.itascaplastics.com/wallprotex-components-type/  [R=301,L]
+
+RewriteCond %{QUERY_STRING} t=size
+RewriteRule ^wallprotex/components/   https://program2.itascaplastics.com/wallprotex-components-size/  [R=301,L]
+
+RewriteCond %{QUERY_STRING} t=series
+RewriteRule ^wallprotex/components/   https://program2.itascaplastics.com/wallprotex-components-series/  [R=301,L]
+
+RewriteCond %{QUERY_STRING} t=lengths
+RewriteRule ^wallprotex/components/   https://program2.itascaplastics.com/wallprotex-components-lengths/  [R=301,L]
+
+RewriteCond %{QUERY_STRING} t=colors
+RewriteRule ^wallprotex/components/   https://program2.itascaplastics.com/wallprotex-components-colors/  [R=301,L]
+
+RewriteCond %{QUERY_STRING} t=hardware
+RewriteRule ^wallprotex/components/   https://program2.itascaplastics.com/wallprotex-components-hardware/  [R=301,L]
+
+
+RewriteRule ^/?parts/(.*)$   https://program.itascaplastics.com/$1  [R=301,L]
+
+RewriteRule ^wall-protex/([a-zA-Z-*]+)/([a-zA-Z*]*)[/]*([a-zA-Z0-9]*)[/]*?$ wallprotex.$1.php?action=$2&id=$3 [L,QSA]
+RewriteRule ^wallprotex/([a-zA-Z-*]+)/([a-zA-Z*]*)[/]*([a-zA-Z0-9]*)[/]*?$ wallprotex.$1.php?action=$2&id=$3 [L,QSA]
+
+RewriteRule ^reports/([a-zA-Z-*]+)/([a-zA-Z*]*)[/]*([a-zA-Z0-9]*)[/]*?$ reports.$1.php?action=$2&id=$3 [L,QSA]
+RewriteRule ^([a-zA-Z0-9-]+)/([a-zA-Z*]*)/([a-zA-Z0-9*]*)[/]?$ $1.php?action=$2&id=$3 [L,QSA]
+RewriteRule ^([a-zA-Z0-9-]+)/([a-zA-Z*]*)/?$ $1.php [L,QSA]
+
+RewriteRule ^packets/([a-zA-Z0-9-*]+)[/]*?$ packets.php?packet=$1 [L,QSA]
+
+
+
+
+RewriteRule ^$ index.php [L,QSA]
+

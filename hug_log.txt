@@ -1,0 +1,826 @@
+Mon, 18 Aug 2025 21:16:18 +0000Array
+(
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue/
+    [QUERY_STRING] => 
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 54550
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 67.165.137.228
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_COOKIE] => PHPSESSID=8nd450edgc930jdpakfo6s3kov
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 67.165.137.228
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_CF_RAY] => 97146e767e53ba0d-MAN
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9,la;q=0.8,es;q=0.7
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => none
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "Windows"
+    [HTTP_SEC_CH_UA_MOBILE] => ?0
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 67.165.137.228, 67.165.137.228
+    [HTTP_X_REAL_IP] => 67.165.137.228
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [REDIRECT_REDIRECT_STATUS] => 200
+    [REDIRECT_REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755551778.7536
+    [REQUEST_TIME] => 1755551778
+)
+
+Mon, 18 Aug 2025 21:16:49 +0000Array
+(
+    [pkce] => 0
+    [code] => EQIYGtN
+    [state] => x2SfD59
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue/?pkce=0&code=EQIYGtN&state=x2SfD59
+    [QUERY_STRING] => pkce=0&code=EQIYGtN&state=x2SfD59
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_QUERY_STRING] => pkce=0&code=EQIYGtN&state=x2SfD59
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 48116
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 67.165.137.228
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_COOKIE] => PHPSESSID=8nd450edgc930jdpakfo6s3kov
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 67.165.137.228
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_CF_RAY] => 97146f363c48e25a-ORD
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9,la;q=0.8,es;q=0.7
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => cross-site
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "Windows"
+    [HTTP_SEC_CH_UA_MOBILE] => ?0
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 67.165.137.228, 67.165.137.228
+    [HTTP_X_REAL_IP] => 67.165.137.228
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [REDIRECT_REDIRECT_STATUS] => 200
+    [REDIRECT_REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755551809.2101
+    [REQUEST_TIME] => 1755551809
+)
+
+Mon, 18 Aug 2025 21:16:49 +0000{"access_token":"1y8kbCsC0Z-WPtlS_Sepb-chYaU","access_token_expires_in":"604799","expires_in":604799,"refresh_token":"8_pzNWs9WUoUXlif5VFgXTWW3Dg","refresh_token_expires_in":"63120000","token_type":"bearer"}
+
+Mon, 18 Aug 2025 21:16:55 +0000Array
+(
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue/
+    [QUERY_STRING] => 
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 48168
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 67.165.137.228
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_COOKIE] => PHPSESSID=8nd450edgc930jdpakfo6s3kov
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 67.165.137.228
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_CF_RAY] => 97146f5e6d60e25a-ORD
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9,la;q=0.8,es;q=0.7
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => none
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "Windows"
+    [HTTP_SEC_CH_UA_MOBILE] => ?0
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 67.165.137.228, 67.165.137.228
+    [HTTP_X_REAL_IP] => 67.165.137.228
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [REDIRECT_REDIRECT_STATUS] => 200
+    [REDIRECT_REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755551815.4642
+    [REQUEST_TIME] => 1755551815
+)
+
+Mon, 18 Aug 2025 21:17:06 +0000Array
+(
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue/
+    [QUERY_STRING] => 
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 40248
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 67.165.137.228
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_COOKIE] => PHPSESSID=8nd450edgc930jdpakfo6s3kov
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 67.165.137.228
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_CF_RAY] => 97146fa44e24e25a-ORD
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9,la;q=0.8,es;q=0.7
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => none
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "Windows"
+    [HTTP_SEC_CH_UA_MOBILE] => ?0
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_CACHE_CONTROL] => max-age=0
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 67.165.137.228, 67.165.137.228
+    [HTTP_X_REAL_IP] => 67.165.137.228
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [REDIRECT_REDIRECT_STATUS] => 200
+    [REDIRECT_REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755551826.64
+    [REQUEST_TIME] => 1755551826
+)
+
+Mon, 18 Aug 2025 21:17:20 +0000Array
+(
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue/
+    [QUERY_STRING] => 
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 51586
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 67.165.137.228
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_COOKIE] => PHPSESSID=8nd450edgc930jdpakfo6s3kov
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 67.165.137.228
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_CF_RAY] => 97146ff86f89e25a-ORD
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9,la;q=0.8,es;q=0.7
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => none
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "Windows"
+    [HTTP_SEC_CH_UA_MOBILE] => ?0
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 67.165.137.228, 67.165.137.228
+    [HTTP_X_REAL_IP] => 67.165.137.228
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [REDIRECT_REDIRECT_STATUS] => 200
+    [REDIRECT_REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755551840.1208
+    [REQUEST_TIME] => 1755551840
+)
+
+Mon, 18 Aug 2025 21:17:44 +0000Array
+(
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue/
+    [QUERY_STRING] => 
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 54246
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 67.165.137.228
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_COOKIE] => PHPSESSID=8nd450edgc930jdpakfo6s3kov
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 67.165.137.228
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_CF_RAY] => 9714708e88ade25a-ORD
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9,la;q=0.8,es;q=0.7
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => none
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "Windows"
+    [HTTP_SEC_CH_UA_MOBILE] => ?0
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 67.165.137.228, 67.165.137.228
+    [HTTP_X_REAL_IP] => 67.165.137.228
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [REDIRECT_REDIRECT_STATUS] => 200
+    [REDIRECT_REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755551864.1228
+    [REQUEST_TIME] => 1755551864
+)
+
+Mon, 18 Aug 2025 21:19:22 +0000Array
+(
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue.php
+    [QUERY_STRING] => 
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 60036
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 98.220.251.218
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 98.220.251.218
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_SEC_FETCH_SITE] => cross-site
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_ACCEPT_LANGUAGE] => en-US
+    [HTTP_SEC_CH_UA_PLATFORM] => "Android"
+    [HTTP_SEC_CH_UA_MOBILE] => ?1
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_REFERER] => android-app://com.google.android.gm/
+    [HTTP_CF_RAY] => 971472f55d3794cc-LHR
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 98.220.251.218, 98.220.251.218
+    [HTTP_X_REAL_IP] => 98.220.251.218
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755551962.8685
+    [REQUEST_TIME] => 1755551962
+)
+
+Mon, 18 Aug 2025 21:19:47 +0000Array
+(
+    [pkce] => 0
+    [code] => Lxt9tr_
+    [state] => x2SfD59
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue/?pkce=0&code=Lxt9tr_&state=x2SfD59
+    [QUERY_STRING] => pkce=0&code=Lxt9tr_&state=x2SfD59
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_QUERY_STRING] => pkce=0&code=Lxt9tr_&state=x2SfD59
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 45826
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 98.220.251.218
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 98.220.251.218
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_CF_RAY] => 9714738fe9a4949c-LHR
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => cross-site
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "Android"
+    [HTTP_SEC_CH_UA_MOBILE] => ?1
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 98.220.251.218, 98.220.251.218
+    [HTTP_X_REAL_IP] => 98.220.251.218
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [REDIRECT_REDIRECT_STATUS] => 200
+    [REDIRECT_REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755551987.5934
+    [REQUEST_TIME] => 1755551987
+)
+
+Mon, 18 Aug 2025 21:19:48 +0000{"access_token":"IuY6c2yNt6vpcPNe0VfJDdT6Ous","access_token_expires_in":"604799","expires_in":604799,"refresh_token":"qJPPvQ-ttOWcGsMidSKYZD3t4C4","refresh_token_expires_in":"63120000","token_type":"bearer"}
+
+Mon, 18 Aug 2025 21:20:32 +0000Array
+(
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue/
+    [QUERY_STRING] => 
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 46300
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 67.165.137.228
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_COOKIE] => PHPSESSID=8nd450edgc930jdpakfo6s3kov
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 67.165.137.228
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_CF_RAY] => 971474ac48d0e1ff-ORD
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9,la;q=0.8,es;q=0.7
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => none
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "Windows"
+    [HTTP_SEC_CH_UA_MOBILE] => ?0
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 67.165.137.228, 67.165.137.228
+    [HTTP_X_REAL_IP] => 67.165.137.228
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [REDIRECT_REDIRECT_STATUS] => 200
+    [REDIRECT_REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755552032.7605
+    [REQUEST_TIME] => 1755552032
+)
+
+Mon, 18 Aug 2025 21:20:49 +0000Array
+(
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue/
+    [QUERY_STRING] => 
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 46454
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 67.165.137.228
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_COOKIE] => PHPSESSID=8nd450edgc930jdpakfo6s3kov
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 67.165.137.228
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_CF_RAY] => 9714751719dae1ff-ORD
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9,la;q=0.8,es;q=0.7
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => none
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "Windows"
+    [HTTP_SEC_CH_UA_MOBILE] => ?0
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 67.165.137.228, 67.165.137.228
+    [HTTP_X_REAL_IP] => 67.165.137.228
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [REDIRECT_REDIRECT_STATUS] => 200
+    [REDIRECT_REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755552049.8135
+    [REQUEST_TIME] => 1755552049
+)
+
+Mon, 18 Aug 2025 21:21:25 +0000Array
+(
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue/
+    [QUERY_STRING] => 
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 48106
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 67.165.137.228
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_COOKIE] => PHPSESSID=8nd450edgc930jdpakfo6s3kov
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 67.165.137.228
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_CF_RAY] => 971475f3ce5d9f06-CDG
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9,la;q=0.8,es;q=0.7
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => none
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "Windows"
+    [HTTP_SEC_CH_UA_MOBILE] => ?0
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_CACHE_CONTROL] => max-age=0
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 67.165.137.228, 67.165.137.228
+    [HTTP_X_REAL_IP] => 67.165.137.228
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [REDIRECT_REDIRECT_STATUS] => 200
+    [REDIRECT_REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755552085.541
+    [REQUEST_TIME] => 1755552085
+)
+
+Mon, 18 Aug 2025 21:22:03 +0000Array
+(
+)
+Array
+(
+    [USER] => itascaweb
+    [HOME] => /home/itascaweb
+    [ORIG_SCRIPT_NAME] => /php8.3-fcgi-itascaweb
+    [ORIG_PATH_TRANSLATED] => /home/itascaweb/public_html/hue.php
+    [ORIG_PATH_INFO] => /hue.php
+    [ORIG_SCRIPT_FILENAME] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [SCRIPT_NAME] => /hue.php
+    [REQUEST_URI] => /hue/
+    [QUERY_STRING] => 
+    [REQUEST_METHOD] => GET
+    [SERVER_PROTOCOL] => HTTP/1.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [REDIRECT_URL] => /hue.php
+    [REMOTE_PORT] => 60014
+    [SCRIPT_FILENAME] => /home/itascaweb/public_html/hue.php
+    [SERVER_ADMIN] => [no address given]
+    [CONTEXT_DOCUMENT_ROOT] => /usr/lib/cgi-bin/php8.3-fcgi-itascaweb
+    [CONTEXT_PREFIX] => /php8.3-fcgi-itascaweb
+    [REQUEST_SCHEME] => https
+    [DOCUMENT_ROOT] => /home/itascaweb/public_html
+    [REMOTE_ADDR] => 67.165.137.228
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 172.26.14.169
+    [SERVER_NAME] => program.itascaplastics.com
+    [SERVER_SOFTWARE] => Apache/2.4.52
+    [SERVER_SIGNATURE] => 
+    [PATH] => /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+    [HTTP_COOKIE] => PHPSESSID=8nd450edgc930jdpakfo6s3kov
+    [HTTP_CF_VISITOR] => {"scheme":"https"}
+    [HTTP_CF_IPCOUNTRY] => US
+    [HTTP_CF_CONNECTING_IP] => 67.165.137.228
+    [HTTP_CDN_LOOP] => cloudflare; loops=1
+    [HTTP_CF_RAY] => 971476e0addf0035-LHR
+    [HTTP_PRIORITY] => u=0, i
+    [HTTP_ACCEPT_LANGUAGE] => en-US,en;q=0.9,la;q=0.8,es;q=0.7
+    [HTTP_ACCEPT_ENCODING] => gzip, br
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => none
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "Windows"
+    [HTTP_SEC_CH_UA_MOBILE] => ?0
+    [HTTP_SEC_CH_UA] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [HTTP_CONNECTION] => close
+    [HTTP_X_FORWARDED_PROTO] => https
+    [HTTP_X_FORWARDED_FOR] => 67.165.137.228, 67.165.137.228
+    [HTTP_X_REAL_IP] => 67.165.137.228
+    [HTTP_HOST] => program.itascaplastics.com
+    [HTTPS] => on
+    [REDIRECT_STATUS] => 200
+    [REDIRECT_HANDLER] => application/x-httpd-fastphp-itascaweb
+    [REDIRECT_HTTPS] => on
+    [REDIRECT_REDIRECT_STATUS] => 200
+    [REDIRECT_REDIRECT_HTTPS] => on
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /hue.php
+    [REQUEST_TIME_FLOAT] => 1755552123.3685
+    [REQUEST_TIME] => 1755552123
+)
+
